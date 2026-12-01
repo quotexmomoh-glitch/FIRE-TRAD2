@@ -1,0 +1,7 @@
+QxSig APK (WebView) - mode d'emploi
+1. Installer Android Studio (gratuit) sur PC.
+2. File > Open > choisir ce dossier QxSigApk, attendre la synchro Gradle.
+3. Build > Build APK(s).
+4. L'APK est dans app/build/outputs/apk/debug/app-debug.apk -> l'envoyer sur le téléphone, autoriser "sources inconnues", installer.
+5. Ouvrir QxSig, se connecter à Quotex dans l'appli (compte DEMO) : le panneau du script apparaît.
+Note : l'appli officielle Quotex ne peut pas être modifiée ; QxSig est une appli séparée qui charge le site Quotex.
